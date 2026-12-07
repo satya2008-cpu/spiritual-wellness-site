@@ -1,34 +1,21 @@
-/* Yoga pose image visibility fix */
-.pose-art {
-  display: block !important;
-  min-height: 420px !important;
-  height: 420px !important;
-  margin: 0 !important;
-  padding: 0 !important;
-  overflow: hidden !important;
-  position: relative !important;
-  background: #443751 !important;
-}
-.pose-art img {
-  display: block !important;
-  width: 100% !important;
-  height: 420px !important;
-  min-height: 420px !important;
-  max-width: 100% !important;
-  object-fit: cover !important;
-  object-position: center 35% !important;
-  opacity: 1 !important;
-  visibility: visible !important;
-  filter: none !important;
-}
-.pose-art figcaption {
-  position: absolute;
-  z-index: 3;
-  right: 10px;
-  bottom: 8px;
-  color: rgba(255,255,255,.8);
-  font-size: 7px;
-}
-@media (max-width: 600px) {
-  .pose-art, .pose-art img { height: 300px !important; min-height: 300px !important; }
-}
+/* Landing-page invitation */
+.yoga-invite { margin-top:-35px; margin-bottom:100px; padding:38px 42px; display:grid; grid-template-columns:auto 1fr auto; align-items:center; gap:25px; position:relative; overflow:hidden; background:linear-gradient(115deg,#332b46,#5f4b69 66%,#866b83); color:#fbf5e9; box-shadow:0 18px 48px rgba(60,45,75,.12); }
+.yoga-invite::after { content:'✧'; position:absolute; top:-55px; right:24%; color:rgba(255,239,204,.14); font-size:180px; pointer-events:none; }
+.yoga-invite-mark { width:66px; height:66px; display:grid; place-items:center; border:1px solid rgba(248,232,198,.45); border-radius:50%; color:#f3d9a8; font-size:31px; }
+.yoga-invite-copy { position:relative; z-index:1; }.yoga-invite-copy .eyebrow { margin-bottom:6px; color:#e2c9e6; }.yoga-invite-copy h2 { color:#fff8eb; font-size:clamp(26px,3vw,36px); }.yoga-invite-copy p:last-child { max-width:550px; margin:8px 0 0; color:#e3d9e6; font-size:12px; }.yoga-invite .button { position:relative; z-index:1; white-space:nowrap; background:#f4e6cc; color:#433653; }.yoga-invite .button:hover { background:white; }
+
+/* Guided yoga page */
+.yoga-page { --yoga-ink:#29233d; }.yoga-page .site-header { background:#f5f0e8; }.yoga-page .primary-nav a[aria-current="page"] { color:#493958; font-weight:700; }
+.yoga-page .yoga-hero { min-height:490px; padding:75px max(7.3%,calc((100% - 1120px)/2)); display:grid; grid-template-columns:1fr .8fr; align-items:center; gap:8%; overflow:hidden; background:radial-gradient(ellipse at 75% 55%,rgba(143,112,151,.14),transparent 40%),#f5f0e8; }
+.yoga-hero-inner { max-width:570px; }.yoga-hero h1 { margin-bottom:19px; font-size:clamp(52px,6vw,76px); line-height:.98; }.yoga-hero h1 em { color:#80618e; font-weight:400; }.yoga-lede { max-width:470px; margin-bottom:26px; color:#71677d; font-size:14px; line-height:1.9; }.yoga-meta { display:flex; flex-wrap:wrap; align-items:center; gap:9px; margin-top:26px; color:#786c7e; font-size:10px; }.yoga-meta span:nth-child(even) { color:#9c7fa4; }
+.yoga-orbit-art { width:min(100%,380px); aspect-ratio:1; justify-self:center; display:grid; place-items:center; position:relative; border-radius:50%; background:radial-gradient(circle,#665371 0,#40364f 48%,#30283d 100%); box-shadow:0 25px 65px rgba(53,42,66,.2); }.yoga-orbit { position:absolute; border:1px solid rgba(249,231,196,.35); border-radius:50%; }.orbit-outer { inset:9%; transform:rotate(30deg) scaleX(.72); box-shadow:0 0 0 16px rgba(249,231,196,.035); }.orbit-inner { inset:20%; transform:rotate(-35deg) scaleX(.74); }.yoga-moon { width:89px; height:89px; border-radius:50%; background:radial-gradient(circle at 35% 30%,#fff4d8,#eac89b 70%); box-shadow:0 0 38px rgba(245,219,168,.38); }.yoga-art-star { position:absolute; color:#fff0c8; text-shadow:0 0 14px rgba(255,240,200,.55); }.yoga-star-a { top:21%; left:25%; font-size:23px; }.yoga-star-b { right:22%; bottom:25%; font-size:17px; }.yoga-art-word { position:absolute; bottom:13%; color:#f4e6cc; font-size:8px; font-weight:600; letter-spacing:3px; text-align:center; line-height:1.4; }
+.yoga-page .session-section { padding:90px max(7.3%,calc((100% - 1120px)/2)) 105px; background:#eae2eb; }.session-heading { max-width:650px; margin:0 auto 43px; text-align:center; }.session-heading .eyebrow { justify-content:center; }.session-heading h2 { margin-bottom:12px; font-size:clamp(35px,4vw,48px); }.session-heading > p:last-child { max-width:550px; margin:auto; color:#71677d; font-size:12px; }
+.flow-layout { max-width:1120px; margin:auto; display:grid; grid-template-columns:1.15fr .85fr; gap:22px; align-items:stretch; }.pose-panel { display:grid; grid-template-columns:.8fr 1.2fr; min-height:420px; overflow:hidden; background:#fbf8f2; box-shadow:0 16px 45px rgba(68,51,78,.07); }
+.pose-art { min-height:100%; margin:0; position:relative; overflow:hidden; background:#443751; }.pose-art img { width:100%; height:100%; min-height:420px; display:block; object-fit:cover; object-position:center 35%; filter:saturate(.72) contrast(.96); }.pose-art::after { content:''; position:absolute; inset:0; background:linear-gradient(180deg,transparent 62%,rgba(38,31,48,.48)); pointer-events:none; }.pose-art figcaption { position:absolute; z-index:2; right:10px; bottom:8px; }.pose-art figcaption span { color:rgba(255,255,255,.78); font-size:7px; }
+.pose-details { padding:30px 28px 25px; display:flex; flex-direction:column; }.pose-kicker { display:flex; justify-content:space-between; color:#8c7c92; font-size:9px; font-weight:700; letter-spacing:1.2px; text-transform:uppercase; }.pose-time { color:#5e4d68; font-size:11px; letter-spacing:.5px; }.pose-details h3 { margin:22px 0 10px; color:#332b42; font-family:var(--serif); font-size:32px; font-weight:500; line-height:1.1; }.pose-cue,.pose-breath { color:#71677d; font-size:11px; line-height:1.8; }.pose-breath { margin-top:0; color:#8a7790; }
+.session-progress { height:3px; margin:auto 0 19px; overflow:hidden; background:#e8dfeb; }.session-progress>span { width:16.666%; height:100%; display:block; background:#80618e; transition:width .35s ease; }.session-controls { display:flex; flex-wrap:wrap; align-items:center; gap:12px; }.session-controls .button { min-height:42px; gap:13px; }.yoga-control,.yoga-reset { padding:8px 0; border:0; border-bottom:1px solid #c6b7c8; background:none; color:#4a3b57; cursor:pointer; font-size:10px; font-weight:600; }.yoga-control span { margin-left:6px; font-size:14px; }.yoga-reset { margin-left:auto; color:#817588; font-weight:400; }.yoga-control:hover,.yoga-reset:hover { border-color:#4a3b57; }.session-status { min-height:17px; margin:12px 0 0; color:#817588; font-size:9px; line-height:1.6; }
+.pose-list-wrap { padding:25px 27px; background:#f7f2eb; }.pose-list-heading { display:flex; justify-content:space-between; padding-bottom:15px; border-bottom:1px solid #e4dbe4; color:#8b7b90; font-size:8px; font-weight:700; letter-spacing:1.3px; }.pose-list { margin:4px 0 20px; padding:0; list-style:none; }.pose-list li { min-height:49px; display:grid; grid-template-columns:27px 1fr 16px; align-items:center; gap:9px; border-bottom:1px solid rgba(224,213,224,.65); color:#655b6c; }.pose-list li.is-current { color:#493958; }.pose-list-number { color:#a094a4; font-size:9px; }.pose-list li.is-current .pose-list-number { color:#80618e; font-weight:700; }.pose-list strong { display:block; font-family:var(--serif); font-size:16px; font-weight:500; line-height:1.2; }.pose-list small { display:block; margin-top:2px; color:#908591; font-size:8px; }.pose-list-mark { opacity:0; color:#9b7da5; font-size:12px; }.pose-list li.is-current .pose-list-mark { opacity:1; }
+.safety-note { padding:13px 14px; display:grid; grid-template-columns:19px 1fr; gap:8px; background:#eee7ef; color:#80618e; }.safety-note>span { font-size:16px; }.safety-note p { margin:0; color:#75697c; font-size:9px; line-height:1.65; }.safety-note strong { color:#493958; font-size:10px; }.yoga-ending { min-height:205px; padding:40px 6%; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }.yoga-ending>span { color:#987ca1; font-size:22px; }.yoga-ending p { margin:7px 0 13px; font-family:var(--serif); font-size:clamp(23px,3vw,32px); }.yoga-ending p em { color:#80618e; }.yoga-ending a { color:#786c7e; border-bottom:1px solid #c1aec5; font-size:10px; }
+@media (max-width:900px){.yoga-invite{margin-bottom:75px;padding:30px;gap:18px}.yoga-page .yoga-hero{padding:65px 6%;grid-template-columns:1fr .7fr;gap:4%}.yoga-orbit-art{width:min(100%,310px)}.yoga-page .session-section{padding-right:6%;padding-left:6%}.flow-layout{grid-template-columns:1fr}.pose-list-wrap{order:2}}
+@media (max-width:600px){.yoga-invite{margin-top:-15px;margin-bottom:65px;padding:25px 22px;grid-template-columns:49px 1fr;gap:15px}.yoga-invite-mark{width:48px;height:48px;font-size:23px}.yoga-invite-copy h2{font-size:26px}.yoga-invite-copy p:last-child{font-size:10px}.yoga-invite>.button{grid-column:2;justify-self:start}.yoga-page .yoga-hero{padding:48px 6% 52px;grid-template-columns:1fr;gap:34px}.yoga-hero h1{font-size:clamp(52px,14vw,68px)}.yoga-orbit-art{width:min(78vw,300px)}.yoga-page .session-section{padding:62px 5% 70px}.session-heading{margin-bottom:28px;text-align:left}.session-heading .eyebrow{justify-content:flex-start}.session-heading h2{font-size:38px}.pose-panel{grid-template-columns:1fr}.pose-art{min-height:190px}.pose-art img{height:260px;min-height:260px}.pose-details{min-height:355px;padding:23px 21px}.pose-details h3{margin-top:17px;font-size:29px}.session-controls{gap:10px}.session-controls .button{padding:0 13px}.pose-list-wrap{padding:21px 19px}}
+@media (prefers-reduced-motion:reduce){.session-progress>span{transition:none}}
