@@ -1,0 +1,56 @@
+/* Moon-and-orbit artwork for the guided pose card. */
+.pose-art {
+  min-height: 420px;
+  margin: 0;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: radial-gradient(circle at 50% 46%, #665371 0, #40364f 48%, #30283d 100%);
+}
+.pose-art::before,
+.pose-art::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 78%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(249,231,196,.38);
+  border-radius: 50%;
+  transform: rotate(30deg) scaleX(.72);
+  box-shadow: 0 0 0 14px rgba(249,231,196,.035);
+}
+.pose-art::after {
+  width: 57%;
+  transform: rotate(-35deg) scaleX(.74);
+  box-shadow: none;
+}
+.pose-art-halo {
+  width: 90px;
+  height: 90px;
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #fff4d8, #eac89b 70%);
+  box-shadow: 0 0 38px rgba(245,219,168,.42);
+}
+.pose-art-symbol {
+  z-index: 1;
+  color: #80618e;
+  font-family: var(--serif);
+  font-size: 45px;
+  text-shadow: 0 1px 5px rgba(255,244,216,.45);
+}
+.pose-art-label {
+  position: absolute;
+  bottom: 23px;
+  color: #f4e6cc;
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+@media (max-width: 600px) {
+  .pose-art { min-height: 250px; }
+  .pose-art::before { width: 65%; }
+  .pose-art::after { width: 48%; }
+}
