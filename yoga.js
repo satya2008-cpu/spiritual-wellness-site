@@ -1,10 +1,10 @@
 const yogaPoses = [
-  { name: 'Mountain Pose', symbol: '✺', cue: 'Stand with your feet grounded and knees soft. Let your shoulders relax, and feel the support of the earth beneath you.', breath: 'Take three unhurried breaths. Imagine your spine growing tall without becoming rigid.' },
-  { name: 'Cat–Cow', symbol: '≈', cue: 'Come onto hands and knees, with hands under shoulders. If this is uncomfortable, stay seated and make small, easy movements through your spine.', breath: 'As you breathe in, gently broaden your chest. As you breathe out, softly round your back. Move only within a comfortable range.' },
-  { name: 'Child’s Pose', symbol: '☾', cue: 'From hands and knees, ease your hips back only as far as feels good. Rest your head on a cushion, or choose a comfortable seated position instead.', breath: 'Let your breath move naturally. This is a resting pose—feel free to remain here or come out at any time.' },
-  { name: 'Low Lunge', symbol: '⌁', cue: 'From hands and knees, bring one foot forward between your hands. Pad the back knee and keep your hands supported. Stay upright if lowering feels uncomfortable.', breath: 'Breathe gently for a few moments, then return to hands and knees and switch sides. Skip this pose if it does not feel right.' },
-  { name: 'Seated Twist', symbol: '◉', cue: 'Sit comfortably with your spine easy and tall. Turn your chest just a little to one side, using your hands for light support—not leverage.', breath: 'Take a few soft breaths, return to center, and try the other side. Keep the movement small and comfortable.' },
-  { name: 'Rest', symbol: '✧', cue: 'Settle in a comfortable seated or lying position. Let your hands rest wherever they feel at ease.', breath: 'Release the effort of the practice. Notice the ground beneath you and let your breathing return to its own rhythm.' }
+  { name: 'Mountain Pose', symbol: '✺', image: 'assets/poses/moon-mountain.svg', cue: 'Stand with your feet grounded and knees soft. Let your shoulders relax, and feel the support of the earth beneath you.', breath: 'Take three unhurried breaths. Imagine your spine growing tall without becoming rigid.' },
+  { name: 'Cat–Cow', symbol: '≈', image: 'assets/poses/moon-cat-cow.svg', cue: 'Come onto hands and knees, with hands under shoulders. If this is uncomfortable, stay seated and make small, easy movements through your spine.', breath: 'As you breathe in, gently broaden your chest. As you breathe out, softly round your back. Move only within a comfortable range.' },
+  { name: 'Child’s Pose', symbol: '☾', image: 'assets/poses/moon-child.svg', cue: 'From hands and knees, ease your hips back only as far as feels good. Rest your head on a cushion, or choose a comfortable seated position instead.', breath: 'Let your breath move naturally. This is a resting pose—feel free to remain here or come out at any time.' },
+  { name: 'Low Lunge', symbol: '⌁', image: 'assets/poses/moon-lunge.svg', cue: 'From hands and knees, bring one foot forward between your hands. Pad the back knee and keep your hands supported. Stay upright if lowering feels uncomfortable.', breath: 'Breathe gently for a few moments, then return to hands and knees and switch sides. Skip this pose if it does not feel right.' },
+  { name: 'Seated Twist', symbol: '◉', image: 'assets/poses/moon-twist.svg', cue: 'Sit comfortably with your spine easy and tall. Turn your chest just a little to one side, using your hands for light support—not leverage.', breath: 'Take a few soft breaths, return to center, and try the other side. Keep the movement small and comfortable.' },
+  { name: 'Rest', symbol: '✧', image: 'assets/poses/moon-rest.svg', cue: 'Settle in a comfortable seated or lying position. Let your hands rest wherever they feel at ease.', breath: 'Release the effort of the practice. Notice the ground beneath you and let your breathing return to its own rhythm.' }
 ];
 
 const poseName = document.querySelector('#pose-name');
@@ -12,7 +12,7 @@ const poseCue = document.querySelector('#pose-cue');
 const poseBreath = document.querySelector('#pose-breath');
 const poseNumber = document.querySelector('#pose-number');
 const poseTimer = document.querySelector('#pose-timer');
-const poseSymbol = document.querySelector('#pose-symbol');
+const poseIllustration = document.querySelector('#pose-illustration');
 const progress = document.querySelector('#session-progress');
 const progressFill = document.querySelector('#progress-fill');
 const poseListItems = [...document.querySelectorAll('#pose-list li')];
@@ -39,7 +39,7 @@ function renderPose() {
   poseBreath.textContent = pose.breath;
   poseNumber.textContent = `${String(poseIndex + 1).padStart(2, '0')} / ${String(yogaPoses.length).padStart(2, '0')}`;
   poseTimer.textContent = formatTime(secondsLeft);
-  poseSymbol.textContent = pose.symbol;
+  poseIllustration.src = pose.image;
   progress.setAttribute('aria-valuenow', String(poseIndex + 1));
   progressFill.style.width = `${((poseIndex + 1) / yogaPoses.length) * 100}%`;
   poseListItems.forEach((item, index) => {
