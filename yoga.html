@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#17142a">
-  <meta name="description" content="A gentle, beginner-friendly yoga flow with specific pose photos, mindful cues, and a simple guided timer.">
+  <meta name="description" content="A gentle, beginner-friendly yoga flow with specific pose illustrations, mindful cues, and a simple guided timer.">
   <title>Gentle Yoga Flow — Still &amp; Becoming</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,13 +20,10 @@
     <a class="brand" href="index.html" aria-label="Still and Becoming, home"><span class="brand-mark" aria-hidden="true">✺</span><span>still <em>&amp;</em> becoming</span></a>
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
     <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <a href="index.html#practice">Rituals</a>
-      <a href="yoga.html" aria-current="page">Yoga flow</a>
-      <a href="index.html#reflection">Journal</a>
+      <a href="index.html#practice">Rituals</a><a href="yoga.html" aria-current="page">Yoga flow</a><a href="index.html#reflection">Journal</a>
       <a class="nav-cta" href="#session">Begin gently <span aria-hidden="true">✧</span></a>
     </nav>
   </header>
-
   <main id="main">
     <section class="yoga-hero" aria-labelledby="yoga-title">
       <div class="yoga-hero-inner">
@@ -38,53 +35,24 @@
       </div>
       <div class="yoga-orbit-art" aria-hidden="true"><div class="yoga-orbit orbit-outer"></div><div class="yoga-orbit orbit-inner"></div><div class="yoga-moon"></div><span class="yoga-art-star yoga-star-a">✧</span><span class="yoga-art-star yoga-star-b">✦</span><span class="yoga-art-word">GROUND<br>·<br>GROW</span></div>
     </section>
-
     <section class="session-section" id="session" aria-labelledby="session-title">
-      <div class="session-heading">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Your practice, your pace</p>
-        <h2 id="session-title">A five-minute <em>grounding flow.</em></h2>
-        <p>Take the poses as gentle invitations. Rest whenever you need, and skip anything that doesn’t feel right for your body.</p>
-      </div>
-
+      <div class="session-heading"><p class="eyebrow"><span class="eyebrow-line"></span> Your practice, your pace</p><h2 id="session-title">A five-minute <em>grounding flow.</em></h2><p>Take the poses as gentle invitations. Rest whenever you need, and skip anything that doesn’t feel right for your body.</p></div>
       <div class="flow-layout">
         <div class="pose-panel" aria-labelledby="pose-name">
-          <figure class="pose-art">
-            <img id="pose-image" src="https://upload.wikimedia.org/wikipedia/commons/4/45/Tadasana_Yoga-Asana_Nina-Mel.jpg" alt="Mountain Pose — Tadasana">
-            <figcaption><a id="pose-photo-credit" href="https://commons.wikimedia.org/wiki/File:Tadasana_Yoga-Asana_Nina-Mel.jpg" target="_blank" rel="noopener noreferrer">Photo: Wikimedia Commons</a></figcaption>
-          </figure>
+          <figure class="pose-art"><img id="pose-image" src="assets/poses/mountain.svg" alt="Mountain Pose — Tadasana"><figcaption><span id="pose-photo-credit">Pose illustration</span></figcaption></figure>
           <div class="pose-details">
             <div class="pose-kicker"><span id="pose-number">01 / 06</span><span class="pose-time"><span aria-hidden="true">◷</span> <span id="pose-timer">0:45</span></span></div>
-            <h3 id="pose-name">Mountain Pose</h3>
-            <p class="pose-cue" id="pose-cue">Stand with your feet grounded and knees soft. Let your shoulders relax, and feel the support of the earth beneath you.</p>
-            <p class="pose-breath" id="pose-breath">Take three unhurried breaths. Imagine your spine growing tall without becoming rigid.</p>
+            <h3 id="pose-name">Mountain Pose</h3><p class="pose-cue" id="pose-cue">Stand with your feet grounded and knees soft. Let your shoulders relax, and feel the support of the earth beneath you.</p><p class="pose-breath" id="pose-breath">Take three unhurried breaths. Imagine your spine growing tall without becoming rigid.</p>
             <div class="session-progress" role="progressbar" aria-label="Yoga flow progress" aria-valuemin="0" aria-valuemax="6" aria-valuenow="1" id="session-progress"><span id="progress-fill"></span></div>
-            <div class="session-controls">
-              <button class="button button-dark" id="session-toggle" type="button" aria-pressed="false">Begin session <span aria-hidden="true">▶</span></button>
-              <button class="yoga-control" id="skip-pose" type="button" aria-label="Skip to next pose">Next pose <span aria-hidden="true">→</span></button>
-              <button class="yoga-reset" id="reset-session" type="button">Reset</button>
-            </div>
+            <div class="session-controls"><button class="button button-dark" id="session-toggle" type="button" aria-pressed="false">Begin session <span aria-hidden="true">▶</span></button><button class="yoga-control" id="skip-pose" type="button" aria-label="Skip to next pose">Next pose <span aria-hidden="true">→</span></button><button class="yoga-reset" id="reset-session" type="button">Reset</button></div>
             <p class="session-status" id="session-status" aria-live="polite">Whenever you’re ready. Press begin to start the gentle timer.</p>
           </div>
         </div>
-
-        <aside class="pose-list-wrap" aria-label="Sequence overview">
-          <div class="pose-list-heading"><span>THE SEQUENCE</span><span>01 — 06</span></div>
-          <ol class="pose-list" id="pose-list">
-            <li class="is-current"><span class="pose-list-number">01</span><span><strong>Mountain</strong><small>Ground and arrive</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li>
-            <li><span class="pose-list-number">02</span><span><strong>Cat–Cow</strong><small>Awaken the spine</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li>
-            <li><span class="pose-list-number">03</span><span><strong>Child’s Pose</strong><small>Rest and soften</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li>
-            <li><span class="pose-list-number">04</span><span><strong>Low Lunge</strong><small>Open with ease</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li>
-            <li><span class="pose-list-number">05</span><span><strong>Seated Twist</strong><small>Move gently</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li>
-            <li><span class="pose-list-number">06</span><span><strong>Rest</strong><small>Receive the moment</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li>
-          </ol>
-          <div class="safety-note"><span aria-hidden="true">♡</span><p><strong>A gentle reminder</strong><br>Nothing should feel sharp or forced. Come out of a pose if you feel pain, dizziness, or strain. This is general wellness guidance, not medical advice.</p></div>
-        </aside>
+        <aside class="pose-list-wrap" aria-label="Sequence overview"><div class="pose-list-heading"><span>THE SEQUENCE</span><span>01 — 06</span></div><ol class="pose-list" id="pose-list"><li class="is-current"><span class="pose-list-number">01</span><span><strong>Mountain</strong><small>Ground and arrive</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li><li><span class="pose-list-number">02</span><span><strong>Cat–Cow</strong><small>Awaken the spine</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li><li><span class="pose-list-number">03</span><span><strong>Child’s Pose</strong><small>Rest and soften</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li><li><span class="pose-list-number">04</span><span><strong>Low Lunge</strong><small>Open with ease</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li><li><span class="pose-list-number">05</span><span><strong>Seated Twist</strong><small>Move gently</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li><li><span class="pose-list-number">06</span><span><strong>Rest</strong><small>Receive the moment</small></span><span class="pose-list-mark" aria-hidden="true">✧</span></li></ol><div class="safety-note"><span aria-hidden="true">♡</span><p><strong>A gentle reminder</strong><br>Nothing should feel sharp or forced. Come out of a pose if you feel pain, dizziness, or strain. This is general wellness guidance, not medical advice.</p></div></aside>
       </div>
     </section>
-
     <section class="yoga-ending" aria-label="Closing reflection"><span aria-hidden="true">✧</span><p>Thank your body for bringing you <em>here.</em></p><a href="index.html">Return to your sanctuary ↑</a></section>
   </main>
-
   <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark" aria-hidden="true">✺</span><span>still <em>&amp;</em> becoming</span></a><p>A sanctuary for the soul.</p><span class="footer-year">© <span id="year"></span></span></footer>
 </body>
 </html>
