@@ -1,9 +1,0 @@
-/* Restore the original decorative pose cards; no pose images are displayed. */
-.pose-art { min-height: 100%; margin: 0; display: grid; place-items: center; position: relative; overflow: hidden; background: linear-gradient(150deg, #443751, #7a6282); }
-.pose-art::before, .pose-art::after { content: ''; position: absolute; width: 210px; height: 210px; border: 1px solid rgba(248,232,198,.25); border-radius: 50%; }
-.pose-art::after { width: 150px; height: 150px; }
-.pose-art-halo { position: absolute; width: 90px; height: 90px; border-radius: 50%; background: rgba(237,211,167,.15); box-shadow: 0 0 45px rgba(237,211,167,.18); }
-.pose-art-symbol { z-index: 1; color: #f1d9a8; font-family: var(--serif); font-size: 69px; text-shadow: 0 0 24px rgba(241,217,168,.22); }
-.pose-art-label { position: absolute; bottom: 23px; color: #eee1ef; font-size: 8px; letter-spacing: 2px; }
-.pose-art img, .pose-art figcaption { display: none !important; }
-@media (max-width: 600px) { .pose-art { min-height: 190px; } .pose-art::before { width: 165px; height: 165px; } .pose-art::after { width: 120px; height: 120px; } }
